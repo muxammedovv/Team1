@@ -1,0 +1,83 @@
+.Cars-main-container {
+    max-width: 1440px   ;
+  width: 90%;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.Cars-main-card {
+  background: #c9c6c6;
+  border-radius: 18px;
+  height: 400px;
+}
+
+
+
+.Cars-main-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.Cars-main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+
+
+.cars-main-line1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px 5px;
+}
+
+.cars-main-line1 h1 {
+  font-size: 22px;
+  color: #222;
+  margin: 0;
+  font-weight: 700;
+}
+
+
+
+.cars-main-line2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px 20px;
+  gap: 10px;
+}
+
+.cars-main-line2 h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #666;
+  font-weight: 500;
+}
+
+.cart-main-btn{
+    width: 90%;
+height: 50;
+padding-top: 13px;
+padding-right: 28px;
+padding-bottom: 13px;
+padding-left: 28px;
+gap: 10px;
+background-color: #5937E0;
+border-radius: 12px;
+color: white;
+font-weight: 900;
+margin-left: 5%;
+}
+
+.Cars-h1-main h2{
+    display: flex;
+    
+    margin-left: 335px;    
+}
