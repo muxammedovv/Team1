@@ -78,9 +78,9 @@ const cars = [
         description: 'Sedan',
         cost:'$70',
         time:'per day',
-        btn:'View Details'
-    },
-
+        btn:'View Details',
+        },
+{
         image: 'car1.png',
         name:'Mercedes',
         description: 'Sedan',
@@ -126,8 +126,7 @@ const cars = [
         description: 'SUV',
         cost:'$50',
         time:'per day'
-    },
+    }
 
-
-]
+] 
 export {cars}
