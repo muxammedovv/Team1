@@ -1,0 +1,96 @@
+
+.Fact-main-container{
+    width: 1440px;
+    display: flex ;
+    align-items: center;
+
+}
+
+
+.Fact-main-card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 100px;
+    
+    text-align: center;
+    background-image: url("/blurcar.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-left: 230px;
+    border-radius: 30px;
+    width: 80%;
+    height: 70vh;
+    background-color: blueviolet;
+}
+
+
+.Fact-main-card h1,p{
+    color: white;
+    font-weight: 1900;
+}
+
+.Fact-main-box11{
+    border-radius: 20px ;
+    width: 240px;
+    height: 100px;
+    background-color: white;
+}
+
+.Fact-main-boxs{
+    display: flex;
+    gap: 170px;
+    
+}
+
+.Fact-stats {
+  width: 1200px;
+  margin: 40px auto;
+
+}
+
+.Fact-card {
+  width: 250px;
+  height: 90px;
+  background: #fff;
+  border-radius: 15px;
+  display: inline-flex;
+  align-items: center;
+  padding: 15px;
+  margin-right: 25px;
+}
+
+.Fact-icon {
+  width: 55px;
+  height: 55px;
+  background: orange;
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  margin-right: 15px;
+}
+
+.Fact-card h2 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.Fact-card p {
+  margin: 5px 0 0;
+  color: gray;
+}
+
+.Fact-main-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.Fact-main-wrapper h2,p{
+    font-size: 25px;
+}

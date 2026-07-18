@@ -1,0 +1,43 @@
+.download {
+  width: 1200px;
+  margin: 80px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.download-content {
+  width: 45%;
+}
+
+.download-title {
+  font-size: 60px;
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+
+.download-text {
+  color: #777;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.download-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.download-btn {
+  width: 170px;
+  cursor: pointer;
+}
+
+.download-image {
+  width: 50%;
+  text-align: right;
+}
+
+.download-phone {
+  width: 500px;
+}
